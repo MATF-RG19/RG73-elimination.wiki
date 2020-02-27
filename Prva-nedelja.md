@@ -8,4 +8,4 @@
 
 # Plan za sledecu nedelju:
  * Napraviti objekte
- * Implementirati kretanje coveka
+ * Postaviti osvetljenje 
