@@ -9,6 +9,6 @@
 
 ![week3-2](https://github.com/MATF-RG19/RG73-elimination/blob/master/screenshots/week3-2.png)
 
-Plan za sledecu nedelju:
+# Plan za sledecu nedelju:
  * Nacrtati loptu 
  * Omoguciti naizmenicno padanje lopti po y osi 
