@@ -10,4 +10,4 @@
 
 # Plan za sledecu nedelju:
  * Eliminisati lopte pri dodiru sa coveculjkom 
- * Postaviti tekst za zivote i skor, i menjati ih u skladu sa sakupljanjem ili propustanjem lopti 
+ * Postaviti tekst za zivote i poene, i menjati ih u skladu sa sakupljanjem ili propustanjem lopti 
