@@ -1,5 +1,5 @@
 # Uradjeno ove nedelje:
- * Dodata animacija igraca, pre kraja igre igrac je tuzan jer je izgubio
+ * Dodata animacija igraca, na kraju igre igrac je sedi i tuzan je jer je izgubio
  * Dodato jos lopti sa razlicitim brojem poena, u zavisnosti od kojih se menja i skor
 
 ### Gif sedme nedelje:
